@@ -41,20 +41,21 @@ a {
     padding: 80px 15%;
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     align-items: centers;
-    gap: 40px;
+    gap: 48px;
     margin: auto;
 }
 
 .hero-text {
     color: #F9FAF8;
-
+    flex: 1 1 auto;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
+    min-width: 0;
     max-width: 500px;
     gap: 12px;
 
@@ -76,14 +77,14 @@ a {
 
 .hero-img {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 
 }
 
 .hero-img img {
     width: 100%;
-    max-width: 300px;
+    max-width: 420px;
     height: auto;
     border-radius: 20px;
 }
